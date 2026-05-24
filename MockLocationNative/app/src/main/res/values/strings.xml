@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">模拟位置</string>
+    <string name="longitude">经度</string>
+    <string name="latitude">纬度</string>
+    <string name="altitude">海拔 (米)</string>
+    <string name="start_mock">开启模拟</string>
+    <string name="stop_mock">停止模拟</string>
+    <string name="mock_running">模拟运行中</string>
+    <string name="mock_stopped">模拟已停止</string>
+    <string name="permission_required">需要位置权限</string>
+    <string name="developer_options_required">需要开启开发者选项</string>
+    <string name="mock_location_app_required">需要将此应用设为模拟位置应用</string>
+</resources>
